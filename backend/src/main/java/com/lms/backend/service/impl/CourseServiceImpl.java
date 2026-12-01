@@ -10,6 +10,7 @@ import com.lms.backend.dto.module.CreateModuleRequest;
 import com.lms.backend.dto.module.ModuleDto;
 import com.lms.backend.dto.quiz.QuizDto;
 import com.lms.backend.entity.*;
+import com.lms.backend.entity.Module;
 import com.lms.backend.enums.CourseLevel;
 import com.lms.backend.enums.CourseStatus;
 import com.lms.backend.exception.ForbiddenException;
